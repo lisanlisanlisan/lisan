@@ -1,0 +1,144 @@
+/* Basic Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #faf9f6;
+    color: #222222;
+    line-height: 1.65;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 5rem;
+}
+
+/* Header & Navigation */
+header {
+    border-bottom: 2px solid #222222;
+    padding-bottom: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.2rem;
+    font-weight: normal;
+    letter-spacing: -0.01em;
+    margin-bottom: 0.35rem;
+}
+
+header p {
+    color: #555555;
+    font-size: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+nav a {
+    color: #222222;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: #999999;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration-color: #222222;
+}
+
+/* Sections & Headings */
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 2.75rem;
+}
+
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.4rem;
+    font-weight: normal;
+    margin-bottom: 1rem;
+    color: #111111;
+}
+
+h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #555555;
+    margin: 1.5rem 0 0.6rem;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    border-top: 1.5px solid #222222;
+    border-bottom: 1.5px solid #222222;
+}
+
+th, td {
+    text-align: left;
+    padding: 0.6rem 0.75rem;
+    border-bottom: 1px solid #e0ded8;
+}
+
+th {
+    font-weight: 600;
+    color: #333333;
+    background-color: #f3f1ec;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Affix / Marker Formatting */
+code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.95em;
+    font-weight: 600;
+    color: #8b261d; /* Deep terracotta/ink red */
+    background-color: transparent;
+}
+
+/* Side-by-side layout for smaller tables */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+}
+
+/* Rules List */
+ul.rules-list {
+    list-style-type: disc;
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+ul.rules-list li {
+    font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+    margin-top: 4rem;
+    padding-top: 1rem;
+    border-top: 1px solid #d6d3cb;
+    color: #666666;
+    font-size: 0.85rem;
+}
