@@ -27,13 +27,13 @@ header h1 {
     font-size: 2.2rem;
     font-weight: normal;
     letter-spacing: -0.01em;
-    margin-bottom: 0.35rem;
+    margin-bottom: 0.5rem;
 }
 
 header p {
-    color: #555555;
+    color: #444444;
     font-size: 1rem;
-    margin-bottom: 1.25rem;
+    margin-bottom: 0.5rem;
 }
 
 nav ul {
@@ -41,6 +41,7 @@ nav ul {
     display: flex;
     flex-wrap: wrap;
     gap: 1.25rem;
+    margin-top: 1.25rem;
 }
 
 nav a {
@@ -110,7 +111,7 @@ code {
     font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     font-size: 0.95em;
     font-weight: 600;
-    color: #8b261d; /* Deep terracotta/ink red */
+    color: #8b261d;
     background-color: transparent;
 }
 
